@@ -1,0 +1,25 @@
+# Genome folders
+*_genome/
+
+# Sequence and annotation files
+*.fna
+*.fa
+*.fasta
+*.faa
+*.fastq
+*.fq
+*.gff
+*.gff3
+*.gtf
+*.fai
+
+# Alignment and variant files
+*.sam
+*.bam
+*.bai
+*.vcf
+
+# Compressed files
+*.gz
+*.zip
+*.tar

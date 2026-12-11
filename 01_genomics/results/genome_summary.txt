@@ -1,0 +1,56 @@
+########## tair10.1 ##########
+== Chromosome names and lengths ==
+NC_003070.9	30427671
+NC_003071.7	19698289
+NC_003074.8	23459830
+NC_003075.7	18585056
+NC_003076.8	26975502
+NC_037304.1	367808
+NC_000932.1	154478
+
+== Name, length and GC% ==
+NC_003070.9 Arabidopsis thaliana chromosome 1 sequence	30427671	35.87
+NC_003071.7 Arabidopsis thaliana chromosome 2, partial sequence	19698289	35.86
+NC_003074.8 Arabidopsis thaliana chromosome 3, partial sequence	23459830	36.33
+NC_003075.7 Arabidopsis thaliana chromosome 4, partial sequence	18585056	36.20
+NC_003076.8 Arabidopsis thaliana chromosome 5, partial sequence	26975502	35.94
+NC_037304.1 Arabidopsis thaliana ecotype Col-0 mitochondrion, complete genome	367808	44.79
+NC_000932.1 Arabidopsis thaliana chloroplast, complete genome	154478	36.29
+
+== Protein-coding genes ==
+27569
+
+== Genes per chromosome ==
+    131 NC_000932.1
+   8771 NC_003070.9
+   5265 NC_003071.7
+   6544 NC_003074.8
+   5007 NC_003075.7
+   7469 NC_003076.8
+    281 NC_037304.1
+
+########## tair12 ##########
+== Chromosome names and lengths ==
+OZ408683.1	32637894
+OZ408684.1	27782540
+OZ408685.1	26149336
+OZ408686.1	25768865
+OZ408687.1	30142610
+
+== Name, length and GC% ==
+OZ408683.1 Arabidopsis thaliana genome assembly, chromosome: 1	32637894	35.96
+OZ408684.1 Arabidopsis thaliana genome assembly, chromosome: 2	27782540	39.33
+OZ408685.1 Arabidopsis thaliana genome assembly, chromosome: 3	26149336	36.51
+OZ408686.1 Arabidopsis thaliana genome assembly, chromosome: 4	25768865	38.85
+OZ408687.1 Arabidopsis thaliana genome assembly, chromosome: 5	30142610	36.26
+
+== Protein-coding genes ==
+26867
+
+== Genes per chromosome ==
+  12635 OZ408683.1
+  10387 OZ408684.1
+  12398 OZ408685.1
+  10124 OZ408686.1
+  13173 OZ408687.1
+
